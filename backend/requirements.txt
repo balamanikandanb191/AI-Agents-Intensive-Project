@@ -1,0 +1,8 @@
+flask
+flask-cors
+python-dotenv
+google-generativeai
+pymongo
+PyPDF2
+requests
+beautifulsoup4

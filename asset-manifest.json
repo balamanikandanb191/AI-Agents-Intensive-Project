@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/AI-Agents-Intensive-Project/static/css/main.2aac9c02.css",
+    "main.js": "/AI-Agents-Intensive-Project/static/js/main.9ab2e226.js",
+    "index.html": "/AI-Agents-Intensive-Project/index.html",
+    "main.2aac9c02.css.map": "/AI-Agents-Intensive-Project/static/css/main.2aac9c02.css.map",
+    "main.9ab2e226.js.map": "/AI-Agents-Intensive-Project/static/js/main.9ab2e226.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2aac9c02.css",
+    "static/js/main.9ab2e226.js"
+  ]
+}
